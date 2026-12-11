@@ -1,66 +1,94 @@
-# 👋 Anurag Sunil Singh
+<h1 align="center">Hi, I'm Anurag Singh 👋</h1>
+<h3 align="center">Senior Mobile Engineer & Tech Lead · Flutter · Kotlin · Swift</h3>
+<p align="center">I build fast, secure, production-grade iOS & Android apps for FinTech, HealthTech and AI products.</p>
 
-💻 **Senior Software Developer | Mobile Engineer | Tech Lead**
-
-I am a **mobile software engineer** passionate about building scalable, performant, and secure applications. My expertise spans **Flutter, Kotlin, and Swift**, with a proven record in designing **FinTech, HealthTech, and AI-powered mobile solutions**.
-
-I bring experience in **leading mobile teams, architecting clean and maintainable codebases, and optimizing app performance** to meet both business goals and user expectations.
-
----
-
-## 🛠️ Core Expertise
-
-- **Mobile Development**: Flutter, Kotlin, Swift, React Native (familiar)
-- **Architectures & Patterns**: MVVM, Clean Architecture, Jetpack Compose, State Management (Bloc, GetX, Provider)
-- **Backend Integration**: REST APIs, Firebase, Secure Payment SDKs (Plaid, Onfido, Razorpay, Stripe)
-- **DevOps & CI/CD**: GitHub Actions, Automated Builds, Release Pipelines, App Store & Play Console Management
-- **Performance Optimization**: Latency reduction, crash-free releases, efficient resource usage
-- **Team Leadership**: Coaching engineers, defining coding standards, reviewing architecture, and mentoring
+<p align="center">
+  <a href="mailto:annurag2402@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Anurag Singh"/></a>
+  <a href="https://www.linkedin.com/in/annuragsingh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Anurag Singh on LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--time-2EA44F?style=for-the-badge" alt="Open to freelance and full-time roles"/>
+  <img src="https://img.shields.io/badge/Based%20in-Mumbai%2C%20India%20(IST)-FF9933?style=for-the-badge" alt="Based in Mumbai, India"/>
+</p>
 
 ---
 
-## 🧩 Technical Stack
+## 🚀 About Me
 
-- **Languages**: Kotlin, Dart, Swift, SQL, C#
-- **Frameworks/Libraries**: Flutter SDK, Jetpack Compose, Coroutines, Dagger Hilt, RxJava, Retrofit, Room, OpenTelemetry
-- **Tools**: Android Studio, Xcode, Git, Firebase, Postman, VS Code
-- **Methodologies**: Agile, Test-Driven Development, Profiling & Debugging, Secure Code Practices
+I'm a **Senior Software Developer and Mobile Tech Lead** from **Mumbai, India**, specialising in **Flutter, native Android (Kotlin, Jetpack Compose) and native iOS (Swift)**. I've designed and shipped apps in **FinTech, HealthTech and AI**, led mobile teams of up to **7 engineers**, and own the whole lifecycle — architecture, code, CI/CD and App Store / Play Store releases.
 
----
-
-## 🏆 Achievements
-
-- 🥇 Twice awarded **Best Employee of the Quarter** for outstanding contributions
-- 🚀 Successfully led and delivered cross-functional projects while managing teams of up to 7 engineers
-- ⚡ Recognized for delivering optimized applications in **new tech stacks under record timelines**
-- 🔒 Improved CI/CD pipelines and API security, reducing release cycle errors by **20%**
-- 📈 Consistently mentored and upskilled team members to deliver high-quality, scalable solutions
+- 🏢 Currently building at **Buildnetic**
+- 🔭 Working on **[DevLens](https://github.com/Annurag-24/devlens)** — an open-source, local-first debugging platform for Flutter, iOS & Android
+- 📈 **5,000+ GitHub contributions** in the last year
+- 💬 Ask me about **Flutter architecture, payment & KYC integrations, app performance and mobile CI/CD**
+- 🤝 **Available for freelance projects, contract work and full-time senior / lead mobile roles** (remote or Mumbai)
 
 ---
 
-## 🌟 Professional Values
+## 💼 How I Can Help Your Team
 
-- Analytical & critical thinking to design robust solutions
-- Attention to detail with a focus on scalability and performance
-- Strong communicator, mentor, and collaborative team player
-- Adaptive to new frameworks, tools, and evolving tech stacks
+| Service | What you get |
+|---|---|
+| 📱 **Cross-platform apps (Flutter)** | One codebase for iOS & Android, Clean Architecture, Bloc / GetX / Provider |
+| 🤖 **Native Android (Kotlin)** | Jetpack Compose, Coroutines, Hilt, Room, Retrofit |
+| 🍎 **Native iOS (Swift)** | Swift apps, native modules and SDK bridges for Flutter |
+| 💳 **FinTech integrations** | Stripe, Razorpay, Plaid and Onfido (KYC) built securely |
+| ⚡ **Performance & stability** | Faster startup, lower latency, crash-free releases, profiling |
+| 🔁 **CI/CD & releases** | GitHub Actions pipelines, automated builds, Play Console & App Store Connect |
+| 🧭 **Tech leadership** | Architecture reviews, coding standards, code reviews, mentoring |
+| 🧪 **MVPs end to end** | Mobile app plus TypeScript / Next.js / Node.js backend and web |
 
----
-
-## 📊 GitHub Stats
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Annurag-24&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Annurag-24&layout=compact&theme=tokyonight)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Annurag-24&theme=tokyonight)
-
----
-
-## 🌐 Connect with Me
-
-- **GitHub**: [Annurag](https://github.com/Annurag-24)  
-- **LinkedIn**: [Anurag LinkedIn](http://linkedin.com/in/annuragsingh)  
-- **Email**: [Anurag Gmail](mailto:annurag2402@gmail.com)
+**Have a project in mind?** 📩 [annurag2402@gmail.com](mailto:annurag2402@gmail.com)
 
 ---
 
-🔥 Always open to **collaborations, freelance opportunities, and innovative product development** in the mobile and tech ecosystem.
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,androidstudio,firebase,ts,nodejs,react,nextjs,mysql,githubactions,git,postman,vscode&perline=15" alt="Tech stack: Flutter, Dart, Kotlin, Swift, Android Studio, Firebase, TypeScript, Node.js, React, Next.js, MySQL, GitHub Actions, Git, Postman, VS Code"/>
+</p>
+
+- **Mobile:** Flutter, Dart, Kotlin, Swift, Jetpack Compose, React Native (familiar)
+- **Architecture:** Clean Architecture, MVVM, Bloc, GetX, Provider, Dependency Injection (Dagger Hilt)
+- **Android libraries:** Coroutines, RxJava, Retrofit, Room
+- **Backend & APIs:** REST, Firebase, Node.js, SQL, OpenTelemetry
+- **Payments & identity:** Stripe, Razorpay, Plaid, Onfido
+- **DevOps:** GitHub Actions, automated build and release pipelines, App Store Connect, Google Play Console
+- **Practices:** Agile, Test-Driven Development, profiling & debugging, secure coding
+
+---
+
+## ⭐ Featured Project
+
+### 🔍 [DevLens](https://github.com/Annurag-24/devlens) — open-source mobile debugging platform
+A **local-first desktop inspector for Flutter, iOS and Android apps**. See network traffic, logs, SQLite queries, performance metrics and device state in real time, with no cloud backend required.
+
+`Flutter` `Dart` `Kotlin` `Swift` `Developer Tools` · SDKs for Flutter, Android and iOS · Network, Log, Database, Performance and Device inspectors with a unified session timeline
+
+---
+
+## 🏆 Highlights
+
+- 🥇 **Best Employee of the Quarter**, awarded twice
+- 👥 Led cross-functional delivery with teams of **up to 7 engineers**
+- 🔒 Improved CI/CD pipelines and API security, cutting **release-cycle errors by 20%**
+- ⚡ Delivered optimised apps on **new tech stacks under tight deadlines**
+- 📚 Mentored and upskilled engineers to ship scalable, high-quality code
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Annurag-24&theme=tokyonight&hide_border=true" alt="Anurag Singh GitHub contribution streak"/>
+</p>
+
+---
+
+## 📫 Let's Work Together
+
+I'm open to **freelance Flutter and mobile app projects**, **contract work** and **senior / lead mobile engineering roles**. Startups, agencies and product companies are all welcome.
+
+<p align="left">
+  <a href="mailto:annurag2402@gmail.com"><img src="https://img.shields.io/badge/Email-annurag2402%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/annuragsingh"><img src="https://img.shields.io/badge/LinkedIn-annuragsingh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Annurag-24"><img src="https://img.shields.io/badge/GitHub-Annurag--24-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
