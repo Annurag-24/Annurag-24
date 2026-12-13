@@ -3,6 +3,7 @@
 <p align="center">I build fast, secure, production-grade iOS & Android apps for FinTech, HealthTech and AI products.</p>
 
 <p align="center">
+  <a href="https://annurag-24.github.io"><img src="https://img.shields.io/badge/Portfolio-annurag--24.github.io-FF6A4D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Anurag Singh portfolio and case studies"/></a>
   <a href="mailto:annurag2402@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Anurag Singh"/></a>
   <a href="https://www.linkedin.com/in/annuragsingh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Anurag Singh on LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--time-2EA44F?style=for-the-badge" alt="Open to freelance and full-time roles"/>
@@ -15,6 +16,7 @@
 
 I'm a **Senior Software Developer and Mobile Tech Lead** from **Mumbai, India**, specialising in **Flutter, native Android (Kotlin, Jetpack Compose) and native iOS (Swift)**. I've designed and shipped apps in **FinTech, HealthTech and AI**, led mobile teams of up to **7 engineers**, and own the whole lifecycle — architecture, code, CI/CD and App Store / Play Store releases.
 
+- 🌐 Portfolio and case studies: **[annurag-24.github.io](https://annurag-24.github.io)**
 - 🏢 Currently building at **Buildnetic**
 - 🔭 Working on **[DevLens](https://github.com/Annurag-24/devlens)** — an open-source, local-first debugging platform for Flutter, iOS & Android
 - 📈 **5,000+ GitHub contributions** in the last year
@@ -88,6 +90,7 @@ A **local-first desktop inspector for Flutter, iOS and Android apps**. See netwo
 I'm open to **freelance Flutter and mobile app projects**, **contract work** and **senior / lead mobile engineering roles**. Startups, agencies and product companies are all welcome.
 
 <p align="left">
+  <a href="https://annurag-24.github.io"><img src="https://img.shields.io/badge/Portfolio-annurag--24.github.io-FF6A4D?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:annurag2402@gmail.com"><img src="https://img.shields.io/badge/Email-annurag2402%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/annuragsingh"><img src="https://img.shields.io/badge/LinkedIn-annuragsingh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Annurag-24"><img src="https://img.shields.io/badge/GitHub-Annurag--24-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
