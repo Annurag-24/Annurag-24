@@ -14,12 +14,11 @@
 
 ## 🚀 About Me
 
-I'm a **Senior Software Developer and Mobile Tech Lead** from **Mumbai, India**, specialising in **Flutter, native Android (Kotlin, Jetpack Compose) and native iOS (Swift)**. I've designed and shipped apps in **FinTech, HealthTech and AI**, led mobile teams of up to **7 engineers**, and own the whole lifecycle — architecture, code, CI/CD and App Store / Play Store releases.
+I'm a **Senior Software Developer and Mobile Tech Lead** from **Mumbai, India**, specialising in **Flutter, native Android (Kotlin, Jetpack Compose) and native iOS (Swift)**. I've designed and shipped apps in **FinTech, HealthTech and AI**, lead a **13-person team** at Buildnetic, and own the whole lifecycle — architecture, code, CI/CD and App Store / Play Store releases.
 
 - 🌐 Portfolio and case studies: **[annurag-24.github.io](https://annurag-24.github.io)**
 - 🏢 Currently building at **Buildnetic**
 - 🔭 Working on **[DevLens](https://github.com/Annurag-24/devlens)** — an open-source, local-first debugging platform for Flutter, iOS & Android
-- 📈 **5,000+ GitHub contributions** in the last year
 - 💬 Ask me about **Flutter architecture, payment & KYC integrations, app performance and mobile CI/CD**
 - 🤝 **Available for freelance projects, contract work and full-time senior / lead mobile roles** (remote or Mumbai)
 
@@ -70,8 +69,8 @@ A **local-first desktop inspector for Flutter, iOS and Android apps**. See netwo
 ## 🏆 Highlights
 
 - 🥇 **Best Employee of the Quarter**, awarded twice
-- 👥 Led cross-functional delivery with teams of **up to 7 engineers**
-- 🔒 Improved CI/CD pipelines and API security, cutting **release-cycle errors by 20%**
+- 👥 Lead a **13-person cross-functional team** as Module Lead
+- 🔒 Hardened **CI/CD pipelines and API security** for safer, more predictable releases
 - ⚡ Delivered optimised apps on **new tech stacks under tight deadlines**
 - 📚 Mentored and upskilled engineers to ship scalable, high-quality code
 
