@@ -1,12 +1,14 @@
 <h1 align="center">Hi, I'm Anurag Singh 👋</h1>
-<h3 align="center">Senior Mobile Engineer & Tech Lead · Flutter · Kotlin · Swift</h3>
-<p align="center">I build fast, secure, production-grade iOS & Android apps for FinTech, HealthTech and AI products.</p>
+<h3 align="center">Flutter, React Native & Full-Stack Developer · Mumbai · Available for new projects</h3>
+<p align="center">I build production iOS, Android and web apps, and the APIs behind them, for FinTech, HealthTech, mobility and SaaS products.</p>
 
 <p align="center">
   <a href="https://annurag-24.github.io"><img src="https://img.shields.io/badge/Portfolio-annurag--24.github.io-FF6A4D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Anurag Singh portfolio and case studies"/></a>
-  <a href="mailto:annurag2402@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Anurag Singh"/></a>
+  <a href="https://annurag-24.github.io/hire-flutter-react-native-developer/"><img src="https://img.shields.io/badge/Hire%20Me-Send%20a%20brief-FF6A4D?style=for-the-badge" alt="Hire Anurag Singh: send a project brief"/></a>
+  <a href="https://wa.me/919004498999"><img src="https://img.shields.io/badge/WhatsApp-%2B91%2090044%2098999-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Anurag Singh"/></a>
+  <a href="mailto:annurag2402@gmail.com"><img src="https://img.shields.io/badge/Email-annurag2402%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Anurag Singh"/></a>
   <a href="https://www.linkedin.com/in/annuragsingh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Anurag Singh on LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--time-2EA44F?style=for-the-badge" alt="Open to freelance and full-time roles"/>
+  <img src="https://img.shields.io/badge/Available%20for-New%20projects-2EA44F?style=for-the-badge" alt="Available for new projects"/>
   <img src="https://img.shields.io/badge/Based%20in-Mumbai%2C%20India%20(IST)-FF9933?style=for-the-badge" alt="Based in Mumbai, India"/>
 </p>
 
@@ -16,11 +18,11 @@
 
 I'm a **Senior Software Developer and Mobile Tech Lead** from **Mumbai, India**, specialising in **Flutter, native Android (Kotlin, Jetpack Compose) and native iOS (Swift)**. I've designed and shipped apps in **FinTech, HealthTech and AI**, lead a **13-person team** at Buildnetic, and own the whole lifecycle — architecture, code, CI/CD and App Store / Play Store releases.
 
-- 🌐 Portfolio and case studies: **[annurag-24.github.io](https://annurag-24.github.io)**
+- 🌐 Portfolio and case studies: **[annurag-24.github.io](https://annurag-24.github.io)** · **[Hire me](https://annurag-24.github.io/hire-flutter-react-native-developer/)**
 - 🏢 Currently building at **Buildnetic**
 - 🔭 Working on **[DevLens](https://github.com/Annurag-24/devlens)** — an open-source, local-first debugging platform for Flutter, iOS & Android
 - 💬 Ask me about **Flutter architecture, payment & KYC integrations, app performance and mobile CI/CD**
-- 🤝 **Available for freelance projects, contract work and full-time senior / lead mobile roles** (remote or Mumbai)
+- 🤝 **Available for new projects**: fixed-scope or hourly, remote worldwide or on-site in Mumbai
 
 ---
 
@@ -37,7 +39,7 @@ I'm a **Senior Software Developer and Mobile Tech Lead** from **Mumbai, India**,
 | 🧭 **Tech leadership** | Architecture reviews, coding standards, code reviews, mentoring |
 | 🧪 **MVPs end to end** | Mobile app plus TypeScript / Next.js / Node.js backend and web |
 
-**Have a project in mind?** 📩 [annurag2402@gmail.com](mailto:annurag2402@gmail.com)
+**Have a project in mind?** [Send a brief](https://annurag-24.github.io/hire-flutter-react-native-developer/#brief) · [WhatsApp](https://wa.me/919004498999) · 📩 [annurag2402@gmail.com](mailto:annurag2402@gmail.com)
 
 ---
 
@@ -86,7 +88,7 @@ A **local-first desktop inspector for Flutter, iOS and Android apps**. See netwo
 
 ## 📫 Let's Work Together
 
-I'm open to **freelance Flutter and mobile app projects**, **contract work** and **senior / lead mobile engineering roles**. Startups, agencies and product companies are all welcome.
+I take on **Flutter, React Native and full-stack projects**, fixed-scope or hourly: new apps, taking over existing ones, and the API and admin panel behind them. Startups, agencies and growing companies are all welcome.
 
 <p align="left">
   <a href="https://annurag-24.github.io"><img src="https://img.shields.io/badge/Portfolio-annurag--24.github.io-FF6A4D?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
